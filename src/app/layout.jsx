@@ -16,8 +16,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Festiny | Rejoindre un serveur de roleplay unique",
-  description: "Festiny est le meilleur endroit pour faire du roleplay de qualité.",
+  title: "Nostra | Rejoindre un serveur de roleplay unique",
+  description: "Nostra est le meilleur endroit pour faire du roleplay de qualité.",
   keywords: [
     "festiny",
     "serveur roleplay",
@@ -29,9 +29,9 @@ export const metadata = {
     canonical: "https://festiny.netlify.app",
   },
   openGraph: {
-    title: "Festiny | Rejoindre un serveur de roleplay unique",
-    description: "Festiny est le meilleur endroit pour faire du roleplay de qualité.",
-    siteName: "Festiny",
+    title: "Nostra | Rejoindre un serveur de roleplay unique",
+    description: "Nostra est le meilleur endroit pour faire du roleplay de qualité.",
+    siteName: "Nostra",
     locale: "fr_FR",
     type: "website",
   },
@@ -46,7 +46,7 @@ export default function RootLayout({ children }) {
         {children}
 
         <p className={styles.footerCopy}>
-          © 2026 Festiny RP — Created by So. All rights reserved. Festiny is a
+          © 2026 Nostra RP — Created by So. All rights reserved. Festiny is a
           fictional project and is not affiliated with Rockstar Games, Take‑Two
           Interactive, or any real‑world brands.
         </p>
@@ -58,11 +58,10 @@ export default function RootLayout({ children }) {
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Organization",
-              name: "Festiny",
-              url: "https://festiny.netlify.app",
-              logo: "https://festiny.netlify.app/logo.png",
-              description:
-                "Envie de rejoindre un serveur unique ? Festiny est le meilleur endroit pour faire du roleplay de qualité.",
+              name: "Nostra",
+              url: "https://nostraroleplay.netlify.app",
+              logo: "https://nostraroleplay.netlify.app/logo.png",
+              description: "Envie de rejoindre un serveur unique ? Festiny est le meilleur endroit pour faire du roleplay de qualité.",
               sameAs: [
                 "https://twitter.com/",
                 "https://instagram.com/",
