@@ -1,6 +1,6 @@
 export default function sitemap() {
     return [{
-        url: "https://nostra.netlify.app",
+        url: "https://nostraroleplay.netlify.app/",
         lastModified: new Date(),
         changeFrequency: "weekly",
         priority: 1,
