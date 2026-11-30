@@ -4,6 +4,6 @@ export default function robots() {
             userAgent: "*",
             allow: "/",
         },
-        sitemap: "https://nostra.netlify.app/sitemap.xml",
+        sitemap: "https://nostraroleplay.netlify.app/sitemap.xml",
     };
 }
