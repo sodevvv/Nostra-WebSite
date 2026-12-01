@@ -46,7 +46,7 @@ export default function RootLayout({ children }) {
         {children}
 
         <p className={styles.footerCopy}>
-          © 2026 Nostra RP — Created by So. All rights reserved. Festiny is a
+          © 2026 Nostra RP — Created by So. All rights reserved. Nostra is a
           fictional project and is not affiliated with Rockstar Games, Take‑Two
           Interactive, or any real‑world brands.
         </p>
