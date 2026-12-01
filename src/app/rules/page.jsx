@@ -9,7 +9,7 @@ const sections = [
     content: (
       <>
         <p>
-          Festiny RP est un serveur Roleplay sérieux. Chaque joueur doit
+          Nostra RP est un serveur Roleplay sérieux. Chaque joueur doit
           incarner un personnage crédible et contribuer à un environnement
           réaliste et immersif.
         </p>
@@ -419,7 +419,7 @@ function rules() {
   const contentRef = useRef(null);
   return <div className={`${styles.rulesLayout} rulesLayout`}>
       <aside className={styles.rulesSidebar}>
-        <p className={styles.sidebarTitle}>Réglements Festiny Roleplay</p>
+        <p className={styles.sidebarTitle}>Réglements Nostra Roleplay</p>
         <div className={styles.sidebarNav}>
           {sections.map((s) => (
             <button key={s.id} className={styles.sidebarLink} onClick={() => sectionRefs.current[s.id].scrollIntoView({ behavior: "smooth", block: "start", }) }>
