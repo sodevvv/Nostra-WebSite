@@ -22,7 +22,7 @@ function Header() {
         <>
             <header className={`${styles.header}`}>
                 <Link href="/" className={styles.logo}>
-                     <img src="./logo.png" alt="Logo" className={styles.logoImage} /> Festiny Roleplay
+                     <img src="./logo.png" alt="Logo" className={styles.logoImage} /> Nostra Roleplay
                 </Link>
                 <nav className={styles.nav}>
                     <ul className={styles.navLinks}>
