@@ -31,7 +31,7 @@ function Home() {
 
                 <h1 className={`${styles.hero__title} hero-title`}>
                     Rejoignez l'aventure
-                    <span>Festiny Roleplay</span>
+                    <span>Nostra Roleplay</span>
                 </h1>
                 <p className={`${styles.hero__description} hero-subtitle`}>
                     Plongez dans un univers immersif où chaque décision compte. 
