@@ -57,7 +57,7 @@ function Staff() {
   return <div className={styles.staffContainer}>
           <div className={styles.staff}>
             <h1 className={styles.title}>
-              FESTINY <span className={styles.highlight}>STAFF</span>
+              NOSTRA <span className={styles.highlight}>STAFF</span>
             </h1>
 
             <div className={styles.searchBar}>
