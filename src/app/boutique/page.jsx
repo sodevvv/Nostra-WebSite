@@ -27,7 +27,7 @@ function Boutique() {
   return <div className={styles.boutiqueContainer}>
       <div className={styles.boutique}>
         <h1 className={styles.title}>
-          FESTINY <span className={styles.highlight}>BOUTIQUE</span>
+          NOSTRA <span className={styles.highlight}>BOUTIQUE</span>
         </h1>
 
         <div className={styles.searchBar}>
